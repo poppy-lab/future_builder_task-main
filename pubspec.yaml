@@ -1,0 +1,21 @@
+name: future_builder_task
+description: "FutureBuilder Demo – Suche Stadt per Postleitzahl."
+publish_to: 'none' # nicht ins pub.dev veröffentlichen
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # intl kann praktisch sein, falls du mal Datums- oder Zahlenformat brauchst
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
